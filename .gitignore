@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+
+# Secrets : ne jamais commiter
+.env
+.env.*
+!.env.example
+
+# Base SQLite et fichiers importés
+data/
+*.db
+*.db-wal
+*.db-shm
+
+.claude/settings.local.json
